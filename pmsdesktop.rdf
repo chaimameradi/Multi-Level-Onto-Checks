@@ -1,0 +1,1627 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/"
+     xml:base="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:untitled-ontology-40="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasAccessTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasAccessTo">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasAccessTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#USER"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasAccessTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#isExploitedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#isExploitedBy">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#isExploitedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#isExploitedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#AtRiskSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#AtRiskSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MitigatedSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MitigatedSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#USER -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#USER"/>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#Attacker -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#Attacker">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#USER"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasAccessTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasAccessTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#USER"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:hasAccessTo rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PharmacyApp"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMAccessControl -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMAccessControl">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:mitigates rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PrivilegeEscalation_Threat"/>
+        <untitled-ontology-40:mitigatesVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RoleBypass"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMAuditLogging -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMAuditLogging">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:mitigates rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnauthorizedAccess_Threat"/>
+        <untitled-ontology-40:reduces rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnauthorizedAccess"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMDataEncryption -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMDataEncryption">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:mitigates rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#DataLeakage_Threat"/>
+        <untitled-ontology-40:mitigatesVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnencryptedData"/>
+        <untitled-ontology-40:reduces rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#DataBreach"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMInputSanitization -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMInputSanitization">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMPasswordHashing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMPasswordHashing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:mitigates rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CredentialTheft_Threat"/>
+        <untitled-ontology-40:mitigatesVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#HardcodedCredentials"/>
+        <untitled-ontology-40:reduces rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CredentialLeakage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMRoleValidation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMRoleValidation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:mitigates rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnauthorizedAccess_Threat"/>
+        <untitled-ontology-40:mitigatesVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InputValidationFlaw"/>
+        <untitled-ontology-40:reduces rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#DataBreach"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMSessionManagement -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMSessionManagement">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:mitigates rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SessionHijacking_Threat"/>
+        <untitled-ontology-40:mitigatesVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MissingSessionControl"/>
+        <untitled-ontology-40:reduces rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SessionCompromise"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CredentialLeakage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CredentialLeakage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CredentialTheft_Threat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CredentialTheft_Threat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:exploits rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#HardcodedCredentials"/>
+        <untitled-ontology-40:impacts rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PharmacyApp"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#Customer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#Customer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#USER"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#DataBreach -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#DataBreach">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#DataLeakage_Threat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#DataLeakage_Threat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:exploits rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InputValidationFlaw"/>
+        <untitled-ontology-40:exploits rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnencryptedData"/>
+        <untitled-ontology-40:impacts rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PharmacyApp"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#HardcodedCredentials -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#HardcodedCredentials">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:mitigates rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SessionHijacking_Threat"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InMemoryStore -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InMemoryStore">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InputValidationFlaw -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InputValidationFlaw">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InsecureDataStorage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InsecureDataStorage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#JavaRuntime -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#JavaRuntime">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MissingAuthentication -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MissingAuthentication">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MissingSessionControl -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MissingSessionControl">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:exploits rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InsecureDataStorage"/>
+        <untitled-ontology-40:exploits rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MissingSessionControl"/>
+        <untitled-ontology-40:impacts rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PharmacyApp"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#Pharmacist -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#Pharmacist">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#USER"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PharmacyApp -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PharmacyApp">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#AtRiskSystem"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MitigatedSystem"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasAccessTo"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:hasRisk rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CredentialLeakage"/>
+        <untitled-ontology-40:hasRisk rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#DataBreach"/>
+        <untitled-ontology-40:hasRisk rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RoleEscalation"/>
+        <untitled-ontology-40:hasRisk rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SessionCompromise"/>
+        <untitled-ontology-40:hasRisk rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnauthorizedAccess"/>
+        <untitled-ontology-40:hasVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#HardcodedCredentials"/>
+        <untitled-ontology-40:hasVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InputValidationFlaw"/>
+        <untitled-ontology-40:hasVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#InsecureDataStorage"/>
+        <untitled-ontology-40:hasVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MissingAuthentication"/>
+        <untitled-ontology-40:hasVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MissingSessionControl"/>
+        <untitled-ontology-40:hasVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RoleBypass"/>
+        <untitled-ontology-40:hasVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnencryptedData"/>
+        <untitled-ontology-40:hasVulnerability rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#WeakAccessControl"/>
+        <untitled-ontology-40:protectedBy rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMAccessControl"/>
+        <untitled-ontology-40:protectedBy rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMAuditLogging"/>
+        <untitled-ontology-40:protectedBy rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMDataEncryption"/>
+        <untitled-ontology-40:protectedBy rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMInputSanitization"/>
+        <untitled-ontology-40:protectedBy rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMPasswordHashing"/>
+        <untitled-ontology-40:protectedBy rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMRoleValidation"/>
+        <untitled-ontology-40:protectedBy rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#CMSessionManagement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PrivilegeEscalation_Threat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PrivilegeEscalation_Threat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:exploits rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RoleBypass"/>
+        <untitled-ontology-40:impacts rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PharmacyApp"/>
+        <untitled-ontology-40:reduces rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RoleEscalation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RoleBypass -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RoleBypass">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RoleEscalation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RoleEscalation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SessionCompromise -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SessionCompromise">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SessionHijacking_Threat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SessionHijacking_Threat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnauthorizedAccess -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnauthorizedAccess">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnauthorizedAccess_Threat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnauthorizedAccess_Threat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#impacts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+            </owl:Restriction>
+        </rdf:type>
+        <untitled-ontology-40:exploits rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MissingAuthentication"/>
+        <untitled-ontology-40:exploits rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#WeakAccessControl"/>
+        <untitled-ontology-40:impacts rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#PharmacyApp"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnencryptedData -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#UnencryptedData">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#WeakAccessControl -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#WeakAccessControl">
+        <rdf:type rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/r">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/t">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/v">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>R3</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/c"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#COUNTERMEASURE"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/c"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#reduces"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/c"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/r"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/r"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MitigatedSystem"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>R1</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#THREAT"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/t"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#exploits"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/t"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/v"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#VULNERABILITY"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/v"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/r"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                <rdf:first>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+                                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/r"/>
+                                                                    </rdf:Description>
+                                                                </rdf:first>
+                                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/r"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>R7</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/r"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#AtRiskSystem"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>R4</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#SYSTEM"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasVulnerability"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/v"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#protectedBy"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/c"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#mitigatesVulnerability"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/c"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/v"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#MitigatedSystem"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>R2</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#hasRisk"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/s"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/r"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40#RISK"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/quicktech/ontologies/2026/4/untitled-ontology-40/r"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
